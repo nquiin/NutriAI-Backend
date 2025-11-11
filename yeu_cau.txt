@@ -1,0 +1,10 @@
+flask
+flask_cors
+psycopg2-binary
+firebase-admin
+openai
+python-dotenv
+pandas
+scikit-learn
+joblib
+numpy
